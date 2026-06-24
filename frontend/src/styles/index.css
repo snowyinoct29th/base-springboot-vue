@@ -1,0 +1,132 @@
+/* 黑金商务风主题 — 全局CSS变量 */
+:root {
+  --bg-primary: #0f1117;
+  --bg-secondary: #1a1d26;
+  --bg-card: #1e2130;
+  --bg-hover: #252830;
+  --bg-active: #2a2d3a;
+
+  --gold-primary: #d4a853;
+  --gold-light: #e8c97a;
+  --gold-dark: #b8923e;
+  --gold-glow: rgba(212, 168, 83, 0.15);
+
+  --text-primary: #e8e8e8;
+  --text-secondary: #8b8fa3;
+  --text-muted: #5a5e6e;
+
+  --border-color: #2e3142;
+  --border-light: #383b4e;
+
+  --success: #52c41a;
+  --danger: #fa541c;
+  --warning: #faad14;
+  --info: #1890ff;
+
+  --radius: 8px;
+  --radius-lg: 12px;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  height: 100%;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+/* Element Plus 暗色覆盖 */
+.el-table {
+  --el-table-bg-color: var(--bg-secondary);
+  --el-table-tr-bg-color: var(--bg-secondary);
+  --el-table-header-bg-color: var(--bg-card);
+  --el-table-row-hover-bg-color: var(--bg-hover);
+  --el-table-border-color: var(--border-color);
+  --el-table-text-color: var(--text-primary);
+  --el-table-header-text-color: var(--text-secondary);
+}
+
+.el-table__row--striped .el-table__cell {
+  background: var(--bg-card) !important;
+}
+
+.el-card {
+  --el-card-bg-color: var(--bg-card);
+  --el-card-border-color: var(--border-color);
+  border-radius: var(--radius-lg);
+}
+
+.el-dialog {
+  --el-dialog-bg-color: var(--bg-secondary);
+  --el-dialog-border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+}
+
+.el-input__wrapper {
+  background: var(--bg-primary) !important;
+  box-shadow: 0 0 0 1px var(--border-color) inset !important;
+}
+
+.el-input__wrapper:hover {
+  box-shadow: 0 0 0 1px var(--gold-dark) inset !important;
+}
+
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 1px var(--gold-primary) inset !important;
+}
+
+.el-input__inner {
+  color: var(--text-primary) !important;
+}
+
+.el-button--primary {
+  --el-button-bg-color: var(--gold-primary);
+  --el-button-border-color: var(--gold-primary);
+  --el-button-hover-bg-color: var(--gold-light);
+  --el-button-hover-border-color: var(--gold-light);
+  --el-button-active-bg-color: var(--gold-dark);
+  --el-button-active-border-color: var(--gold-dark);
+  color: #0f1117;
+  font-weight: 600;
+}
+
+.el-menu {
+  --el-menu-bg-color: var(--bg-secondary);
+  --el-menu-text-color: var(--text-secondary);
+  --el-menu-active-color: var(--gold-primary);
+  --el-menu-hover-bg-color: var(--bg-hover);
+  border-right: none !important;
+}
+
+.el-menu-item.is-active {
+  background: var(--gold-glow) !important;
+  border-left: 3px solid var(--gold-primary);
+}
+
+.el-pagination {
+  --el-pagination-bg-color: transparent;
+  --el-pagination-text-color: var(--text-secondary);
+  --el-pagination-button-bg-color: var(--bg-card);
+}
+
+/* 滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

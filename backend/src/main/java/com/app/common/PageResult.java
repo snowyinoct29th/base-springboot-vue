@@ -1,0 +1,27 @@
+package com.app.common;
+
+import com.baomidou.mybatisplus.core.metadata.IPage;
+import lombok.Data;
+
+import java.util.List;
+
+/**
+ * 分页响应包装
+ */
+@Data
+public class PageResult<T> {
+
+    private List<T> records;
+    private long total;
+    private long page;
+    private long size;
+
+    public static <T> PageResult<T> of(IPage<T> page) {
+        PageResult<T> result = new PageResult<>();
+        result.setRecords(page.getRecords());
+        result.setTotal(page.getTotal());
+        result.setPage(page.getCurrent());
+        result.setSize(page.getSize());
+        return result;
+    }
+}
